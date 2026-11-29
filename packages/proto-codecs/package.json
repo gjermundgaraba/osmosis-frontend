@@ -58,6 +58,6 @@
     "@cosmjs/stargate": "0.29.0",
     "@cosmjs/tendermint-rpc": "0.29.0",
     "long": "^5.2.0",
-    "protobufjs": "^6.11.2"
+    "protobufjs": "^7.6.5"
   }
 }
